@@ -56,6 +56,9 @@ class _GroupExpensePageState
 
     sheetController.addListener(_onSheetChanged);
 
+    // Clear calculator when entering this page
+    context.read<CalculatorCubit>().clear();
+
     context
         .read<GroupExpenseCubit>()
         .loadDummyMembers();

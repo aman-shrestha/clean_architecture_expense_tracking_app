@@ -1,17 +1,69 @@
-# clean_architecture_expense_tracking_app
+## 📱 Features
 
-A new Flutter project.
+### Personal Expense
+- Add personal expenses
+- Calculator-based amount input
+- Expense description
+- Date selection
+- Category support (if implemented)
+- Clean and responsive UI
 
-## Getting Started
+### Party Transaction
+- Record **Lend** transactions
+- Record **Borrow** transactions
+- Calculator-style amount entry
+- Description field
+- Transaction date selection
+- Dynamic transaction type switching
 
-This project is a starting point for a Flutter application.
+### Calculator
+- Custom calculator keypad
+- Expression evaluation
+- Percentage calculations
+- Live amount preview
 
-A few resources to get you started if this is your first Flutter project:
+### UI
+- Material 3 Design
+- Smooth animations
+- Responsive layout
+- Reusable widgets
+- Modern color palette
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 🏗️ Architecture
+
+This project follows **Clean Architecture**.
+
+```
+lib/
+│
+├── app/
+│   └── router/
+│
+├── core/
+│   ├── calculator/
+│   ├── di/
+│   └── theme/
+│
+├── features/
+│   ├── calculator/
+│   ├── personal_expense/
+│   ├── party_transaction/
+│   ├── group_expense/
+│   └── home/
+│
+└── shared/
+    ├── enums/
+    └── widgets/
+
+
+# 🛠️ Built With
+
+- Flutter
+- Dart
+- flutter_bloc
+- Equatable
+- Go Router
+- Get It (Dependency Injection)
+- Clean Architecture

@@ -47,6 +47,13 @@ class _AddExpensePageState
       DateTime.now();
 
   @override
+  void initState() {
+    super.initState();
+    // Clear calculator when entering this page
+    context.read<CalculatorCubit>().clear();
+  }
+
+  @override
   void dispose() {
     _descriptionController.dispose();
     _categoryController.dispose();
