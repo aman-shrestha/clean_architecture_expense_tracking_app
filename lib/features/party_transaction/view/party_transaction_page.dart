@@ -377,6 +377,10 @@ class _PartyTransactionViewState
                                     _descriptionFocusNode,
                                 maxLines: 4,
                                 minLines: 2,
+                                textInputAction: TextInputAction.done,
+                                onSubmitted: (_) {
+                                  FocusScope.of(context).unfocus();
+                                },
                                 style:
                                     const TextStyle(
                                   color: AppColors
